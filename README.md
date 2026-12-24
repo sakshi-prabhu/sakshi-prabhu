@@ -1,16 +1,16 @@
-## Hi there 👋
+<img src="assets/banner.svg" alt="Sakshi Prabhu, IT Engineering student. I build web apps with the MERN stack." width="100%">
 
-<!--
-**sakshi-prabhu/sakshi-prabhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[LinkedIn](https://www.linkedin.com/in/sakshi-prabhu-aa6100384/) · [TypeArena](https://type-arena-puce.vercel.app) · [Tied](https://try-tied.vercel.app/)
 
-Here are some ideas to get you started:
+Hi, I'm Sakshi, an IT Engineering student who enjoys building web apps for people to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+<img src="assets/skills.svg" alt="Skills. Languages: JavaScript, Java, Python, C++. Frontend: HTML, React. Backend: Node.js, Express. Database: MongoDB." width="100%">
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [**TypeArena**](https://type-arena-puce.vercel.app) | Practice typing or challenge friends to real-time typing battles |
+| [**Tied**](https://try-tied.vercel.app/) | Bring your links, projects and socials together on one personalized page, with analytics |
